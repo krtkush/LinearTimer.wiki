@@ -3,4 +3,4 @@
 3. [**Versioning**](https://github.com/krtkush/LinearTimer/wiki/Versioning)
 4. [**Setup**](https://github.com/krtkush/LinearTimer/wiki/Setup)
 5. [**Usage**](https://github.com/krtkush/LinearTimer/wiki/Usage)
-6. [*Contribution*](https://github.com/krtkush/LinearTimer/wiki/Contribution)
+6. [**Contribution**](https://github.com/krtkush/LinearTimer/wiki/Contribution)
