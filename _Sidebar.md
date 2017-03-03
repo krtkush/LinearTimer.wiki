@@ -4,9 +4,3 @@
 4. [**Setup**](https://github.com/krtkush/LinearTimer/wiki/Setup)
 5. [**Usage**](https://github.com/krtkush/LinearTimer/wiki/Usage)
 6. [*Contribution*](https://github.com/krtkush/LinearTimer/wiki/Contribution)
-3. **SDK Reference**
-    * Login to LeanTesting
-    * Projects
-        * Create
-        * List all
-    * Get user information
