@@ -40,6 +40,45 @@ After adding the view, here is how it is initialized and used -
           }
     });
 
+    // Pause the timer
+    findViewById(R.id.pauseTimer).setOnClickListener(new View.OnClickListener() {
+          @Override
+          public void onClick(View v) {
+             try {
+                linearTimer.pauseTimer();
+             } catch (IllegalStateException e) {
+                e.printStackTrace();
+                Toast.makeText(MainActivity.this, e.getMessage(), Toast.LENGTH_SHORT).show();
+             }
+          }
+     });
+
+    // Resume the timer
+    findViewById(R.id.resumeTimer).setOnClickListener(new View.OnClickListener() {
+        @Override
+        public void onClick(View v) {
+              try {
+                linearTimer.resumeTimer();
+              } catch (IllegalStateException e) {
+                  e.printStackTrace();
+                  Toast.makeText(MainActivity.this, e.getMessage(), Toast.LENGTH_SHORT).show();
+              }
+          }
+     });
+
+    // Reset the timer
+    findViewById(R.id.resetTimer).setOnClickListener(new View.OnClickListener() {
+       @Override
+       public void onClick(View v) {
+           try {
+               linearTimer.resetTimer();
+           } catch (IllegalStateException e) {
+               e.printStackTrace();
+               Toast.makeText(MainActivity.this, e.getMessage(), Toast.LENGTH_SHORT).show();
+           }
+       }
+    });
+
 ##View Customization
 
 List of attributes available to toggle LinearTimer's look -
