@@ -1,3 +1,5 @@
+An implementation with all the customization options used can be seen in the [app](https://github.com/krtkush/LinearTimer/tree/master/app) available within the LinearTimer repository. To run this app, you need to clone the repo on your computer and then compile it via Android Studio.
+
 ##Basics
 
 First, you need to add `LinearTimerView` into your XML layout -
