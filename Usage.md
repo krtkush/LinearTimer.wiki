@@ -79,7 +79,7 @@ After adding the view, here is how it is initialized and used -
        }
     });
 
-List of methods to control the timer
+List of methods available to control the timer -
 
 | | Method | Description |
 |---|---|---|---|
