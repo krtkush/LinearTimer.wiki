@@ -2,15 +2,15 @@
 
 First, you need to add `LinearTimerView` into your XML layout -
 
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:timer="http://schemas.android.com/apk/res-auto"
 
     <io.github.krtkush.lineartimer.LinearTimerView
         android:id="@+id/linearTimer"
         android:layout_centerHorizontal="true"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        app:radius="20dp"
-        app:strokeWidth="3dp"/>
+        timer:radius="20dp"
+        timer:strokeWidth="3dp"/>
 
 Note that `"wrap_content"` for height and width is recommended. Using other values might not lead correct rendering of the view.
 
@@ -19,7 +19,7 @@ After adding the view, here is how it is initialized and used -
     LinearTimerView linearTimerView = (LinearTimerView)
                                         findViewById(R.id.linearTimer);
 
-    LinearTimer linearTimer = new new LinearTimer.Builder()
+    LinearTimer linearTimer = new LinearTimer.Builder()
                 .linearTimerView(linearTimerView)
                 .duration(10 * 1000)
                 .build();
@@ -53,6 +53,8 @@ List of attributes available to toggle LinearTimer's look -
 |5.|progressColor|Optional|The color of the progress arc that animates over the initial color.
 
 ###Setting view attributes via XML
+
+    xmlns:timer="http://schemas.android.com/apk/res-auto"
 
     <io.github.krtkush.lineartimer.LinearTimerView
          android:id="@+id/linearTimer"
@@ -106,6 +108,10 @@ Methods that can be used to set certain parameters of LinearTimer while initiali
 ###Linear Timer View
 
 `linearTimerView()` method accepts the view reference to the linearTimerView.
+
+     LinearTimerView linearTimerView = (LinearTimerView) findViewById(R.id.linearTimer);
+
+     ...new LinearTimer.Builder().linearTimerView(linearTimerView).build();
 
 ###Duration
 
