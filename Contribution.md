@@ -1,3 +1,3 @@
 Any kind of contribution will be appreciated; feel free to create a pull request or file issues on the issue tracker.
 
-Please make sure you provide adequate documentation (in this wiki and/or within the code) whenever you change/add new code. 
+Please make sure you provide adequate documentation (in this wiki and/or within the code).
