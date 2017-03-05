@@ -40,21 +40,29 @@ After adding the view, here is how it is initialized and used -
           }
     });
 
-##Customization
+##View Customization
 
 List of attributes available to toggle LinearTimer's look -
 
-| | Attribute  | Type  | Description  
+| | Attribute  | Type  | Description |
 |---|---|---|---|
 |1.|radius|Optional|The radius of the circle.
 |2.|strokeWidth|Optional|The thickness of the circle boundary.
 |3.|startingPoint|Optional|The angle from where, in the timer, you want the animation to start. 270 is the 12 O'Clock position.
 |4.|initialColor|Optional|The initial color of the circle. 
-|5.|initialColor|Optional|The color of the progress arc that animates over the initial color.
+|5.|progressColor|Optional|The color of the progress arc that animates over the initial color.
 
-###Setting attributes programmatically
+###Setting view attributes programmatically
 
-Linear Timer also gives you the option to set the above attributes via java code. 
+Linear Timer also gives you the option to set the above attributes via java code.
+
+| | Attribute | Type  | Methods |
+|---|---|---|---|
+|1.|radius|Optional|`setCircleRadiusInDp(int)` & `getCircleRadiusInDp()`|
+|2.|strokeWidth|Optional|`setStrokeWidthInDp(int)` & `getStrokeWidthInDp()`|
+|3.|startingPoint|Optional|`setStartingPoint(int)` & `getStartingPoint()`|
+|4.|initialColor|Optional|`setInitialColor(int)` & `getInitialColor()`| 
+|5.|progressColor|Optional|`setProgressColor(int)` & `getProgressColor()`|
 
      // Assign attribute values to the view programmatically
      // This will override the attributes set via the XML.
@@ -71,15 +79,17 @@ Note that any attributes set via XML will be overridden by the ones declared in 
 
 ## Builder Methods
 
-| | Attribute  | Type |
-|---|---|---|
-|1.|linearTimerView()|Mandatory
-|2.|duration()|Mandatory|
-|3.|timerListener()|Optional|
-|4.|progressDirection()|Optional|
-|5.|preFillAngle()|Optional|
-|6.|endingAngle()|Optional|
-|7.|getCountUpdate()|Optional|
+Methods that can be used to set certain parameters of LinearTimer while initializing it. 
+
+| | Attribute  | Type | Description |
+|---|---|---|---|
+|1.|linearTimerView()|Mandatory| Reference to the LinearTimer view.
+|2.|duration()|Mandatory| Duration for which the timer should run.
+|3.|timerListener()|Optional| Receive call backs for various LinearTimer related events.
+|4.|progressDirection()|Optional| Direction in which the timer should progress.
+|5.|preFillAngle()|Optional| Point till which the progress bar should be pre-filled.
+|6.|endingAngle()|Optional| Point till which the progress should fill.
+|7.|getCountUpdate()|Optional| Receive updates about the time elapsed since the timer has started or the time remaining for the timer to finish.
 
 ###Duration
 
