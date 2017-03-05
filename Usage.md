@@ -54,15 +54,15 @@ List of attributes available to toggle LinearTimer's look -
 
 ###Setting view attributes via XML
 
-  <io.github.krtkush.lineartimer.LinearTimerView
-       android:id="@+id/linearTimer"
-       android:layout_width="wrap_content"
-       android:layout_height="wrap_content"
-       timer:radius="20dp"
-       timer:strokeWidth="2dp"
-       timer:startingPoint="270"
-       timer:initialColor="@color/colorPrimary"
-       timer:progressColor="@color/colorAccent" />
+    <io.github.krtkush.lineartimer.LinearTimerView
+         android:id="@+id/linearTimer"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         timer:radius="20dp"
+         timer:strokeWidth="2dp"
+         timer:startingPoint="270"
+         timer:initialColor="@color/colorPrimary"
+         timer:progressColor="@color/colorAccent" />
 
 ###Setting view attributes programmatically
 
