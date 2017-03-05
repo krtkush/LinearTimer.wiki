@@ -12,6 +12,7 @@ First, you need to add `LinearTimerView` into your XML layout -
 
 Note that "wrap_content" for height and width is the correct argument. Using other values might not lead correct rendering of the view.
 
+
 List of attributes available to toggle LinearTimer's basic style -
 
 1. **radius** - (Mandatory) The radius of the circle.
@@ -20,6 +21,22 @@ List of attributes available to toggle LinearTimer's basic style -
 4. **initialColor** - (Optional) The initial color of the circle.
 5. **progressColor** - (Optional) The color of the progress arc that animates over the initial color.
 
+**Setting attributes programmatically**
+
+Linear Timer also gives you the option to set the above attributes via java code. 
+
+     // Assign attribute values to the view programmatically
+     // This will override the attributes set via the XML.
+
+     LinearTimerView linearTimerView = (LinearTimerView) findViewById(R.id.linearTimer);
+
+     linearTimerView.setStrokeWidthInDp(5);
+     linearTimerView.setCircleRadiusInDp(40);
+     linearTimerView.setStartingPoint(90);
+     linearTimerView.setInitialColor(Color.BLACK);
+     linearTimerView.setProgressColor(Color.GREEN);
+
+Note that any attributes set via XML will be overridden by the ones declared in the java code. 
 
 After adding the view, here is how it is initialized and used -
 
