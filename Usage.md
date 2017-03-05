@@ -83,7 +83,7 @@ Methods that can be used to set certain parameters of LinearTimer while initiali
 
 | | Attribute  | Type | Description |
 |---|---|---|---|
-|1.|[linearTimerView](https://github.com/krtkush/LinearTimer/wiki/Usage#linear-timer-view)|Mandatory| Reference to the LinearTimer view.
+|1.|[linearTimerView()](https://github.com/krtkush/LinearTimer/wiki/Usage#linear-timer-view)|Mandatory| Reference to the LinearTimer view.
 |2.|[duration()](https://github.com/krtkush/LinearTimer/wiki/Usage#duration)|Mandatory| Duration for which the timer should run.
 |3.|[timerListener()](https://github.com/krtkush/LinearTimer/wiki/Usage#timer-listener)|Optional| Receive call backs for various LinearTimer related events.
 |4.|[progressDirection()](https://github.com/krtkush/LinearTimer/wiki/Usage#progress-direction)|Optional| Direction in which the timer should progress.
