@@ -7,7 +7,7 @@
    * [View customization](https://github.com/krtkush/LinearTimer/wiki/Usage#view-customization)
        * [Setting view attributes via XML](https://github.com/krtkush/LinearTimer/wiki/Usage#setting-view-attributes-via-xml)
        * [Setting view attributes programmatically](https://github.com/krtkush/LinearTimer/wiki/Usage#setting-view-attributes-programmatically)
-   * [Builder Method](https://github.com/krtkush/LinearTimer/wiki/Usage#builder-methods)
+   * [Builder Methods](https://github.com/krtkush/LinearTimer/wiki/Usage#builder-methods)
        * [Linear Timer View](https://github.com/krtkush/LinearTimer/wiki/Usage#linear-timer-view)
        * [Duration](https://github.com/krtkush/LinearTimer/wiki/Usage#duration)
        * [Timer Listener](https://github.com/krtkush/LinearTimer/wiki/Usage#timer-listener)
