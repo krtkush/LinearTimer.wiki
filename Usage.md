@@ -93,13 +93,13 @@ List of methods available to control the timer -
 
 List of attributes available to toggle LinearTimer's look -
 
-| | Attribute  | Type  | Description | Methods | 
-|---|---|---|---|---|
-|1.|radius|Optional|The radius of the circle.|`setCircleRadiusInDp(int)` & `getCircleRadiusInDp()`|
-|2.|strokeWidth|Optional|The thickness of the circle boundary.|`setStrokeWidthInDp(int)` & `getStrokeWidthInDp()`|
-|3.|startingPoint|Optional|The angle from where, in the timer, you want the animation to start. 270 is the 12 O'Clock position.|`setStartingPoint(int)` & `getStartingPoint()`|
-|4.|initialColor|Optional|The initial color of the circle. |`setInitialColor(int)` & `getInitialColor()`| 
-|5.|progressColor|Optional|The color of the progress arc that animates over the initial color.|`setProgressColor(int)` & `getProgressColor()`|
+| | Attribute  | Type  | Description | Methods | Default value |
+|---|---|---|---|---|---|
+|1.|radius|Optional|The radius of the circle.|`setCircleRadiusInDp(int)` & `getCircleRadiusInDp()`|5|
+|2.|strokeWidth|Optional|The thickness of the circle boundary.|`setStrokeWidthInDp(int)` & `getStrokeWidthInDp()`|2|
+|3.|startingPoint|Optional|The angle from where, in the timer, you want the animation to start. 270 is the 12 O'Clock position.|`setStartingPoint(int)` & `getStartingPoint()`|270|
+|4.|initialColor|Optional|The initial color of the circle. |`setInitialColor(int)` & `getInitialColor()`| #FFC107|
+|5.|progressColor|Optional|The color of the progress arc that animates over the initial color.|`setProgressColor(int)` & `getProgressColor()`|#00796B|
 
 ###Setting view attributes via XML
 
