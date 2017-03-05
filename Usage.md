@@ -1,3 +1,5 @@
+##Basics
+
 First, you need to add `LinearTimerView` into your XML layout -
 
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -10,40 +12,14 @@ First, you need to add `LinearTimerView` into your XML layout -
         app:radius="20dp"
         app:strokeWidth="3dp"/>
 
-Note that "wrap_content" for height and width is the correct argument. Using other values might not lead correct rendering of the view.
-
-
-List of attributes available to toggle LinearTimer's basic style -
-
-1. **radius** - (Mandatory) The radius of the circle.
-2. **strokeWidth** - (Mandatory) The thickness of the circle boundary.
-3. **startingPoint** - (Optional) The angle from where, in the timer, you want the animation to start. 270 is the 12 O'Clock position.
-4. **initialColor** - (Optional) The initial color of the circle.
-5. **progressColor** - (Optional) The color of the progress arc that animates over the initial color.
-
-**Setting attributes programmatically**
-
-Linear Timer also gives you the option to set the above attributes via java code. 
-
-     // Assign attribute values to the view programmatically
-     // This will override the attributes set via the XML.
-
-     LinearTimerView linearTimerView = (LinearTimerView) findViewById(R.id.linearTimer);
-
-     linearTimerView.setStrokeWidthInDp(5);
-     linearTimerView.setCircleRadiusInDp(40);
-     linearTimerView.setStartingPoint(90);
-     linearTimerView.setInitialColor(Color.BLACK);
-     linearTimerView.setProgressColor(Color.GREEN);
-
-Note that any attributes set via XML will be overridden by the ones declared in the java code. 
+Note that `"wrap_content"` for height and width is recommended. Using other values might not lead correct rendering of the view.
 
 After adding the view, here is how it is initialized and used -
 
-     LinearTimerView linearTimerView = (LinearTimerView)
+    LinearTimerView linearTimerView = (LinearTimerView)
                                         findViewById(R.id.linearTimer);
 
-     LinearTimer linearTimer = new new LinearTimer.Builder()
+    LinearTimer linearTimer = new new LinearTimer.Builder()
                 .linearTimerView(linearTimerView)
                 .duration(10 * 1000)
                 .build();
@@ -64,7 +40,48 @@ After adding the view, here is how it is initialized and used -
           }
     });
 
-##Duration
+##Customization
+
+List of attributes available to toggle LinearTimer's look -
+
+| | Attribute  | Type  | Description  
+|---|---|---|---|
+|1.|radius|Optional|The radius of the circle.
+|2.|strokeWidth|Optional|The thickness of the circle boundary.
+|3.|startingPoint|Optional|The angle from where, in the timer, you want the animation to start. 270 is the 12 O'Clock position.
+|4.|initialColor|Optional|The initial color of the circle. 
+|5.|initialColor|Optional|The color of the progress arc that animates over the initial color.
+
+###Setting attributes programmatically
+
+Linear Timer also gives you the option to set the above attributes via java code. 
+
+     // Assign attribute values to the view programmatically
+     // This will override the attributes set via the XML.
+
+     LinearTimerView linearTimerView = (LinearTimerView) findViewById(R.id.linearTimer);
+
+     linearTimerView.setStrokeWidthInDp(5);
+     linearTimerView.setCircleRadiusInDp(40);
+     linearTimerView.setStartingPoint(90);
+     linearTimerView.setInitialColor(Color.BLACK);
+     linearTimerView.setProgressColor(Color.GREEN);
+
+Note that any attributes set via XML will be overridden by the ones declared in the java code. 
+
+## Builder Methods
+
+| | Attribute  | Type |
+|---|---|---|
+|1.|linearTimerView()|Mandatory
+|2.|duration()|Mandatory|
+|3.|timerListener()|Optional|
+|4.|progressDirection()|Optional|
+|5.|preFillAngle()|Optional|
+|6.|endingAngle()|Optional|
+|7.|getCountUpdate()|Optional|
+
+###Duration
 
 The `duration()` method is overloaded for the following two cases -
 
@@ -74,7 +91,7 @@ The `duration()` method is overloaded for the following two cases -
 
 `new LinearTimer.Builder().duration(10 * 1000).build();` or `new LinearTimer.Builder().duration(10 * 1000, 5 * 1000).build();`
 
-##Timer Listener
+###Timer Listener
 
 A `TimerListener` can be implemented to receive call backs for various LinearTimer related events.
 
@@ -101,7 +118,7 @@ And then, override the `animationComplete` and `timerTick` methods.
         Log.i("Time left or Time elapsed", String.valueOf(tickUpdateInMillis));
     }
 
-##Progress Direction
+###Progress Direction
 
 The user can choose to make the progress bar animate in either clockwise or anti-clockwise manner. To change the direction `progressDirection(int progressDirection)` method needs to be added while building LinearTimer.
 
@@ -115,7 +132,7 @@ progressDirection() can have either of the following two parameters -
 
 The default direction is set as clockwise.
 
-##Pre-fill Angle
+###Pre-fill Angle
 
 If the user wants to pre-fill the circle with the progress color `preFillAngle(float angle)` needs to be added while building LinearTimer. The argument contains the angle till which the pre-fill should occur.
 
@@ -123,7 +140,7 @@ If the user wants to pre-fill the circle with the progress color `preFillAngle(f
 
 The default value is 0.
 
-##Ending Angle
+###Ending Angle
 
 User can change the angle at which the progress ends by adding `endingAngle(int endingAngle)` method to the Builder.
 
@@ -131,7 +148,7 @@ User can change the angle at which the progress ends by adding `endingAngle(int 
 
 The default value is 0.
 
-##Count Updates
+###Count Updates
 
 The user can choose to receive the time elapsed since the timer has started or the time remaining for the timer to finish. `getCountUpdate(int countType, long updateInterval)` needs to be added to the builder along with implementation of `TimerListener`.
 
