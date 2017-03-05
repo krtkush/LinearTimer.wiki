@@ -52,6 +52,18 @@ List of attributes available to toggle LinearTimer's look -
 |4.|initialColor|Optional|The initial color of the circle. 
 |5.|progressColor|Optional|The color of the progress arc that animates over the initial color.
 
+###Setting view attributes via XML
+
+  <io.github.krtkush.lineartimer.LinearTimerView
+       android:id="@+id/linearTimer"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       timer:radius="20dp"
+       timer:strokeWidth="2dp"
+       timer:startingPoint="270"
+       timer:initialColor="@color/colorPrimary"
+       timer:progressColor="@color/colorAccent" />
+
 ###Setting view attributes programmatically
 
 Linear Timer also gives you the option to set the above attributes via java code.
