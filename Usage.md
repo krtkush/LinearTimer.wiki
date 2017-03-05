@@ -84,12 +84,16 @@ Methods that can be used to set certain parameters of LinearTimer while initiali
 | | Attribute  | Type | Description |
 |---|---|---|---|
 |1.|linearTimerView()|Mandatory| Reference to the LinearTimer view.
-|2.|duration()|Mandatory| Duration for which the timer should run.
-|3.|timerListener()|Optional| Receive call backs for various LinearTimer related events.
-|4.|progressDirection()|Optional| Direction in which the timer should progress.
-|5.|preFillAngle()|Optional| Point till which the progress bar should be pre-filled.
-|6.|endingAngle()|Optional| Point till which the progress should fill.
-|7.|getCountUpdate()|Optional| Receive updates about the time elapsed since the timer has started or the time remaining for the timer to finish.
+|2.|[duration()](https://github.com/krtkush/LinearTimer/wiki/Usage#duration)|Mandatory| Duration for which the timer should run.
+|3.|[timerListener()](https://github.com/krtkush/LinearTimer/wiki/Usage#timer-listener)|Optional| Receive call backs for various LinearTimer related events.
+|4.|[progressDirection()](https://github.com/krtkush/LinearTimer/wiki/Usage#progress-direction)|Optional| Direction in which the timer should progress.
+|5.|[preFillAngle()](https://github.com/krtkush/LinearTimer/wiki/Usage#pre-fill-angle)|Optional| Point till which the progress bar should be pre-filled.
+|6.|[endingAngle()](https://github.com/krtkush/LinearTimer/wiki/Usage#ending-angle)|Optional| Point till which the progress should fill.
+|7.|[getCountUpdate()](https://github.com/krtkush/LinearTimer/wiki/Usage#count-updates)|Optional| Receive updates about the time elapsed since the timer has started or the time remaining for the timer to finish.
+
+###Linear Timer View
+
+`linearTimerView()` method accepts the view reference to the linearTimerView.
 
 ###Duration
 
