@@ -81,7 +81,7 @@ After adding the view, here is how it is initialized and used -
        }
     });
 
-List of methods available to control or get status of Linear Timer-
+###List of methods available to control or get status of Linear Timer -
 
 | | Method | Description |
 |---|---|---|---|
@@ -92,7 +92,37 @@ List of methods available to control or get status of Linear Timer-
 |5.|restartTimer()|Restart the timer from the starting angle; the timer will start again.|
 |5.|getState()|Get current state of the timer.|
 
-## Timer States
+###Start
+
+Start may be called only when LinearTimer is in `INITIALIZED` state. A call to this method in any other state will throw an `IllegalStateException`. This method starts the linear timer. The user may start by:
+
+        linearTimer.startTimer();
+
+###Pause
+
+Pause may only be called when LinearTimer is in `ACTIVE` state. A call to this method in any other state will throw an `IllegalStateException`. Pausing the LinearTimer will stop the arc animation in its tracks and the counter as well, removing any callbacks registered. The user may access this feature by:  
+
+        linearTimer.pauseTimer(); 
+
+###Resume
+
+Resume may be called when the timer is in `PAUSED` state. A call to this, like pause above, will throw an `IllegalStateException` if done in any other state. Resuming will re-register the callbacks & continue the arc animation where it left off. The user may resume by: 
+
+        linearTimer.resumeTimer();  
+
+###Reset
+
+Reset is used to revert LinearTimer to its original state (as it was in the `INITIALIZED` state). May only be called in `PAUSED` or `INITIALIZED` state or `IllegalStateException` will be thrown. The user may reset the LinearTimer by:  
+
+        linearTimer.resetTimer();
+
+###Restart
+
+Restart reverts the LinearTimer to its original state and then immediately starts it again. This method is accessible during any state of the timer. Restart can be called by: 
+
+        linearTimer.restartTimer();
+
+###Timer States
 
 LinearTimer has four states which may be retrieved by `linearTimer.getState()` method. The states govern the program's flow and when features like `start`, `pause`, `resume` & `reset` may be accessed. The states are enumerated in `LinearTimerStates` enum and each has its own integer representation.  
 
