@@ -198,6 +198,8 @@ Methods that can be used to set certain parameters of LinearTimer while initiali
 
      ...new LinearTimer.Builder().linearTimerView(linearTimerView).build();
 
+Absence of view reference results in `LinearTimerViewMissingException`.
+
 ##Duration
 
 The `duration()` method is overloaded for the following two cases -
@@ -205,6 +207,7 @@ The `duration()` method is overloaded for the following two cases -
 1. The user provides the total duration and the timer runs for that given duration.
 2. The user provides the total duration and the elapsed time duration. In this case, LinearTimer will automatically calculate the pre-fill angle according to the time elapsed. Also, any value passed into `preFillAngle()` method will be ignored.
 
+Absence of duration results in `LinearTimerDurationMissingException`.
 
 `new LinearTimer.Builder().duration(10 * 1000).build();` or `new LinearTimer.Builder().duration(10 * 1000, 5 * 1000).build();`
 
@@ -234,6 +237,8 @@ And then, override the `animationComplete` and `timerTick` methods.
     public void timerTick(long tickUpdateInMillis) {
         Log.i("Time left or Time elapsed", String.valueOf(tickUpdateInMillis));
     }
+
+Absence of correct reference to the listener results in `LinearTimerListenerMissingException`.
 
 ##Progress Direction
 
