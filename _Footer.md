@@ -1,1 +1,1 @@
-Content of this page has also been contributed by [dakshsrivastava](https://github.com/dakshsrivastava).
+Content of this wiki has been contributed by [krtkush](https://github.com/krtkush) and [dakshsrivastava](https://github.com/dakshsrivastava).
