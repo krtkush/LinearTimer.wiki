@@ -1,1 +1,1 @@
-The Repository (issues)[https://github.com/krtkush/LinearTimer/issues] page is available in case of any kind of requests or bug reports.
+The Repository [issues](https://github.com/krtkush/LinearTimer/issues) page is available in case of any kind of requests or bug reports.
