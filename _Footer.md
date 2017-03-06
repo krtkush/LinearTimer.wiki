@@ -1,1 +1,1 @@
-Content of this wiki has been contributed by [krtkush](https://github.com/krtkush) and [dakshsrivastava](https://github.com/dakshsrivastava).
+The Repository (issues)[https://github.com/krtkush/LinearTimer/issues] page is available in case of any kind of requests or bug reports.
