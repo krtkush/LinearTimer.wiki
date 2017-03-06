@@ -4,6 +4,7 @@
 4. [**Setup**](https://github.com/krtkush/LinearTimer/wiki/Setup)
 5. [**Usage**](https://github.com/krtkush/LinearTimer/wiki/Usage)
    * [Basics](https://github.com/krtkush/LinearTimer/wiki/Usage#basics)
+   * [Timer States](https://github.com/krtkush/LinearTimer/wiki/Usage#timer-states)
    * [View customization](https://github.com/krtkush/LinearTimer/wiki/Usage#view-customization)
        * [Setting view attributes via XML](https://github.com/krtkush/LinearTimer/wiki/Usage#setting-view-attributes-via-xml)
        * [Setting view attributes programmatically](https://github.com/krtkush/LinearTimer/wiki/Usage#setting-view-attributes-programmatically)
