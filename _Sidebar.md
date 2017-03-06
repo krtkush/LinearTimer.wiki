@@ -11,7 +11,7 @@
            4. [Reset](https://github.com/krtkush/LinearTimer/wiki/Usage#reset)
            5. [Restart](https://github.com/krtkush/LinearTimer/wiki/Usage#restart)
            6. [Timer State](https://github.com/krtkush/LinearTimer/wiki/Usage#timer-states)
-   * [View customization](https://github.com/krtkush/LinearTimer/wiki/Usage#view-customization)
+   * [View Customization](https://github.com/krtkush/LinearTimer/wiki/Usage#view-customization)
        * [Setting view attributes via XML](https://github.com/krtkush/LinearTimer/wiki/Usage#setting-view-attributes-via-xml)
        * [Setting view attributes programmatically](https://github.com/krtkush/LinearTimer/wiki/Usage#setting-view-attributes-programmatically)
    * [Builder Methods](https://github.com/krtkush/LinearTimer/wiki/Usage#builder-methods)
