@@ -81,7 +81,7 @@ After adding the view, here is how it is initialized and used -
        }
     });
 
-List of methods available to control the timer -
+List of methods available to control or get status of Linear Timer-
 
 | | Method | Description |
 |---|---|---|---|
@@ -90,6 +90,18 @@ List of methods available to control the timer -
 |3.|resumeTimer()|Resume the timer from its pause position.|
 |4.|resetTimer()|Reset the timer to the starting angle; the timer will not start after reset.|
 |5.|restartTimer()|Restart the timer from the starting angle; the timer will start again.|
+|5.|getState()|Get current state of the timer.|
+
+## Timer States
+
+LinearTimer has four states which may be retrieved by `linearTimer.getState()` method. The states govern the program's flow and when features like `start`, `pause`, `resume` & `reset` may be accessed. The states are enumerated in `LinearTimerStates` enum and each has its own integer representation.  
+
+| | State | Description | Integer representation |
+|---|---|---|---|
+|1.|INITIALIZED|The initialized state is when LinearTimer has not run even once and/or .reset() method was executed. Call `.startTimer()` to move into the active state.| 0 |
+|2.|ACTIVE|The active state is when LinearTimer is ticking. From this state, the user may only call `.pauseTimer()`. |1|
+|3.|PAUSED|The pause state is when the user has intentionally paused the LinearTimer using the `.pauseTimer()` method. From this state, only `.restartTimer()`, `.reset()` & `.resume()` may be called.|2|
+|4.|FINISHED|The Finished state is when LinearTimer has finished ticking and `.animationComplete()` callback method has been executed. Only `.restartTimer()` and `.reset()` may be called.  |3|
 
 ##View Customization
 
@@ -97,8 +109,8 @@ List of attributes available to toggle LinearTimer's look -
 
 | | Attribute  | Type  | Description | Methods | Default value |
 |---|---|---|---|---|---|
-|1.|radius|Optional|The radius of the circle.|`setCircleRadiusInDp(int)` & `getCircleRadiusInDp()`|5|
-|2.|strokeWidth|Optional|The thickness of the circle boundary.|`setStrokeWidthInDp(int)` & `getStrokeWidthInDp()`|2|
+|1.|radius|Optional|The radius of the circle.|`setCircleRadiusInDp(int)` & `getCircleRadiusInDp()`|5 dp|
+|2.|strokeWidth|Optional|The thickness of the circle boundary.|`setStrokeWidthInDp(int)` & `getStrokeWidthInDp()`|2 dp|
 |3.|startingPoint|Optional|The angle from where, in the timer, you want the animation to start. 270 is the 12 O'Clock position.|`setStartingPoint(int)` & `getStartingPoint()`|270|
 |4.|initialColor|Optional|The initial color of the circle. |`setInitialColor(int)` & `getInitialColor()`| #FFC107|
 |5.|progressColor|Optional|The color of the progress arc that animates over the initial color.|`setProgressColor(int)` & `getProgressColor()`|#00796B|
