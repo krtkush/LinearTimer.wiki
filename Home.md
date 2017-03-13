@@ -14,4 +14,7 @@ Features -
 
 ...and much more.
 
+
+Download the [demo app from the Play Store](https://play.google.com/store/apps/details?id=io.github.krtkush.lineartimeproject).
+
 [![Android Arsenal](https://img.shields.io/badge/Android%20Arsenal-Linear%20Timer-brightgreen.svg?style=flat)](https://android-arsenal.com/details/1/4959)
